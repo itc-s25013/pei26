@@ -26,3 +26,16 @@ adjust_kosaji = adjust_recipe(recipe_kosaji, recipe_servs, cook_servs)
 cook_oosaji, cook_kosaji = divmod(adjust_kosaji, 3)
 
 print(f'{cook_servs}人前では、大さじが{cook_oosaji:.0f}杯と小さじが{round_kosaji(cook_kosaji)}杯です。')
+
+
+
+"""メモ
+前提
+recipe_servs:レシピの分量（人数）
+saji_type:さじの種類（大さじはL、小さじはS）
+recipe_saji:調味料の分量（入力したさじ単位）
+cook_servs:作る料理の人数
+adjust_kosaji:作る料理の調味料の分量（小さじ単位）
+※大さじ1杯は小さじ3杯
+
+"""
